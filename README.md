@@ -80,3 +80,5 @@ If you want to run or tweak the project on your own machine:
 ## License
 
 Built for learning and entertainment. Feel free to explore, fork, and play!
+
+You can also play on: https://bandit-chase.vercel.app
