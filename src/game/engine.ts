@@ -5790,7 +5790,9 @@ export class BanditChaseEngine {
     );
     this.viewWidth = this.cssWidth / this.viewScale;
 
-    const desiredGroundScreenY = this.cssHeight * 0.78;
+    const isShortLandscape =
+      this.cssHeight <= 520 && this.cssWidth > this.cssHeight;
+    const desiredGroundScreenY = this.cssHeight * (isShortLandscape ? 0.75 : 0.78);
     this.groundScreenOffsetY = desiredGroundScreenY - CONFIG.GROUND_Y * this.viewScale;
   }
 

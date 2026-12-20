@@ -1,0 +1,10 @@
+{
+  "name": "Bandit Chase",
+  "short_name": "Bandit Chase",
+  "description": "Fast-paced 10-stage rooftop parkour chase runner and boss battle.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b1019",
+  "theme_color": "#0b1019"
+}
