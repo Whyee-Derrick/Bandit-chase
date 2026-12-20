@@ -1,0 +1,6 @@
+{
+  "name": "Dash Runner",
+  "description": "A fast-paced 2D endless side-scrolling arcade runner with double jumping, distance-charged Dash Smash bursts, and procedural Web Audio effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

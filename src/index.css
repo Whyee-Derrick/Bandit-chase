@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #0b1019;
+    overflow: hidden;
+    touch-action: manipulation;
+  }
+}
+
+/* Keycap styling for keyboard control hints */
+.keycap {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.375rem;
+  background-color: rgba(30, 41, 59, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-bottom-width: 2px;
+  color: #e2e8f0;
+  white-space: nowrap;
+}
+
+@keyframes hud-pulse-border {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.35), 0 0 18px rgba(56, 189, 248, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.08), 0 0 26px rgba(56, 189, 248, 0.48);
+  }
+}
+
+.dash-ready-glow {
+  animation: hud-pulse-border 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dash-ready-glow {
+    animation: none;
+  }
+}
